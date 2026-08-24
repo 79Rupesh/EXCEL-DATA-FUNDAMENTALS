@@ -1,0 +1,11 @@
+gender,race/ethnicity,parental level of education,test preparation course,math score,reading score,writing score
+female,group B,bachelor's degree,none,72,72,74
+male,group C,some college,completed,69,90,88
+female,group A,master's degree,none,90,95,93
+male,group D,associate's degree,completed,47,57,44
+female,group B,high school,none,76,78,75
+male,group E,some high school,completed,71,83,78
+female,group C,college,none,88,92,95
+male,group D,some college,completed,55,76,70
+female,group A,high school,none,65,66,68
+male,group B,bachelor's degree,completed,83,86,91
